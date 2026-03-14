@@ -1,0 +1,25 @@
+{
+  "name": "@fab9/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "start": "bun run dist/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4",
+    "@hono/zod-validator": "^0.4",
+    "@fab9/db": "workspace:*",
+    "@fab9/shared": "workspace:*",
+    "drizzle-orm": "^0.44",
+    "postgres": "^3",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "bun-types": "^1",
+    "typescript": "^5"
+  }
+}
